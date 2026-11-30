@@ -406,12 +406,19 @@ body {
 }
 
 /* Some partner logos are dark artwork meant for a white page, and they
-   disappear against this banner. Flattening one to white is per logo and
-   set in the CMS, because the editor can see which ones need it and we
-   cannot: doing it to all of them would throw away the colour in the ones
-   that are already right. */
+   disappear against this banner. The build measures each one and picks the
+   treatment; the CMS can overrule it per logo. Flattening is not applied to
+   all of them, because it would throw away the colour in the ones that are
+   already right. */
 .rec-logo-banner__image--lighten {
   filter: brightness(0) invert(1);
+}
+
+/* For a logo burned into a black rectangle. Screen blending drops black to
+   nothing against the banner behind it, which leaves the mark and its
+   colours and spares the editor finding a transparent version. */
+.rec-logo-banner__image--screen {
+  mix-blend-mode: screen;
 }
 
 .rec-logo-banner__item:hover .rec-logo-banner__image {

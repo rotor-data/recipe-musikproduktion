@@ -1,6 +1,18 @@
 import React from "react"
 import PropTypes from "prop-types"
 
+// The build measures each logo and says whether it needs flattening to
+// white or its black rectangle screened away. The editor can overrule that
+// per logo when the measurement gets it wrong.
+const treatmentOf = item => {
+  const mode = item?.lightenMode || "auto"
+  if (mode === "never") return ""
+  if (mode === "always") return " rec-logo-banner__image--lighten"
+  if (item?.autoScreen) return " rec-logo-banner__image--screen"
+  if (item?.autoLighten) return " rec-logo-banner__image--lighten"
+  return ""
+}
+
 const LogosSection = ({ section = {} }) => {
   const cmsLogos = (section.logos || [])
     .map((item, index) => ({
@@ -10,7 +22,7 @@ const LogosSection = ({ section = {} }) => {
         typeof item?.image === "string" ? item.image : item?.image?.publicURL || "",
       alt: item?.alt || "Partner logo",
       href: item?.href || "",
-      lighten: Boolean(item?.lighten),
+      treatment: treatmentOf(item),
     }))
     .filter(item => item.image)
 
@@ -27,9 +39,7 @@ const LogosSection = ({ section = {} }) => {
               <img
                 src={item.image}
                 alt={item.alt || "Partner logo"}
-                className={`rec-logo-banner__image${
-                  item.lighten ? " rec-logo-banner__image--lighten" : ""
-                }`}
+                className={`rec-logo-banner__image${item.treatment}`}
                 loading="lazy"
               />
             )

@@ -41,7 +41,6 @@ sections:
         alt: SVT
         href: ""
       - image: /img/pngfind.com-meijiao-png-3331548.png
-        lighten: true
         alt: Universal
       - image: /img/logo-gallery/TLC_Logo.svg.png
         alt: TLC

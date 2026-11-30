@@ -30,6 +30,10 @@ module.exports = {
     // sees one and never throws. A deleted picture then just goes missing
     // from the page instead of stopping the build.
     "drop-missing-images",
+    // Measures each partner logo and marks the ones that need help showing
+    // up against the dark banner. Before the remark transformer for the
+    // same reason as above: it writes to the frontmatter.
+    "logo-contrast",
     "gatsby-plugin-react-helmet",
     {
       resolve: "gatsby-plugin-sass",

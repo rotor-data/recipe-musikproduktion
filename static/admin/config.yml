@@ -141,18 +141,25 @@ collections:
                       - label: Logo image
                         name: image
                         widget: image
-                        hint: Logotypfilen. Helst en PNG med genomskinlig bakgrund. Är logotypen mörk, kryssa i rutan nedanför.
+                        hint: Logotypfilen. En PNG med genomskinlig bakgrund är bäst, men sajten reder ut en mörk logotyp eller en svart ruta på egen hand.
                       - label: Alt text
                         name: alt
                         widget: string
                         required: false
                         hint: Företagets namn i text. Läses upp för den som inte kan se bilden.
-                      - label: Logotypen är mörk
-                        name: lighten
-                        widget: boolean
+                      - label: Behandling
+                        name: lightenMode
+                        widget: select
                         required: false
-                        default: false
-                        hint: Kryssa i om logotypen är mörk och försvinner mot den mörka bakgrunden. Då visas den helt i vitt. Lämna tom för logotyper som redan syns bra.
+                        default: auto
+                        options:
+                          - label: Automatiskt
+                            value: auto
+                          - label: Visa i vitt
+                            value: always
+                          - label: Lämna orörd
+                            value: never
+                        hint: Lämna på Automatiskt. Sajten mäter logotypen när den byggs och gör en mörk logotyp vit, eller tar bort en svart ruta runt den, så att den syns mot den mörka bakgrunden. Byt bara om resultatet blir fel.
                       - label: External link
                         name: href
                         widget: string

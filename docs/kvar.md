@@ -26,6 +26,13 @@
   `PLRS5cojQPHiE` ligger som standardvärde i `netlify/functions/youtube.js`.
   Sätt variabeln om listan byts ut, så slipper vi en kodändring.
 
+## Loggbannern
+
+- **`sharp` används av `plugins/logo-contrast` utan att stå i `package.json`.**
+  Den finns redan installerad som beroende till `gatsby-plugin-sharp`, så
+  bygget fungerar, men en framtida uppgradering kan ta bort den under oss.
+  En rad att lägga till när vi ändå rör beroendena.
+
 ## Netlify-flytten
 
 - Domänen är tillbaka på Squarespace sedan rollbacken. Netlify-certet är giltigt

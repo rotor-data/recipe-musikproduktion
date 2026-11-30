@@ -184,7 +184,9 @@ export const query = graphql`
             }
             alt
             href
-            lighten
+            lightenMode
+            autoLighten
+            autoScreen
           }
           cards {
             tagline
