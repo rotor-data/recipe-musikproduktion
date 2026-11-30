@@ -141,12 +141,18 @@ collections:
                       - label: Logo image
                         name: image
                         widget: image
-                        hint: Logotypfilen. Ljus logotyp fungerar bäst mot den mörka bakgrunden.
+                        hint: Logotypfilen. Helst en PNG med genomskinlig bakgrund. Är logotypen mörk, kryssa i rutan nedanför.
                       - label: Alt text
                         name: alt
                         widget: string
                         required: false
                         hint: Företagets namn i text. Läses upp för den som inte kan se bilden.
+                      - label: Logotypen är mörk
+                        name: lighten
+                        widget: boolean
+                        required: false
+                        default: false
+                        hint: Kryssa i om logotypen är mörk och försvinner mot den mörka bakgrunden. Då visas den helt i vitt. Lämna tom för logotyper som redan syns bra.
                       - label: External link
                         name: href
                         widget: string

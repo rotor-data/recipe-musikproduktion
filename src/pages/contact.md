@@ -21,13 +21,13 @@ contact:
   emailLabel: Frequency link
   email: info@recipemusikproduktion.se
   actions:
-    - label: Oscillator 01
+    - label: ""
       title: Start project
       href: /contact
-    - label: Oscillator 02
+    - label: ""
       title: View portfolio
       href: /work
-    - label: Oscillator 03
+    - label: ""
       title: Open gallery
       href: /people
   mapBody: |

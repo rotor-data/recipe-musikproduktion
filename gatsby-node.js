@@ -206,6 +206,9 @@ exports.createSchemaCustomization = ({ actions }) => {
       image: File @fileByRelativePath
       alt: String
       href: String
+      # Declared rather than inferred: with no logo ticked the field would
+      # not exist at all, and every query asking for it would fail the build.
+      lighten: Boolean
     }
 
     type GalleryImage {

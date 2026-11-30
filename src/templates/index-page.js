@@ -184,6 +184,7 @@ export const query = graphql`
             }
             alt
             href
+            lighten
           }
           cards {
             tagline

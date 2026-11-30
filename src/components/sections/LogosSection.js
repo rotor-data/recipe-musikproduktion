@@ -10,6 +10,7 @@ const LogosSection = ({ section = {} }) => {
         typeof item?.image === "string" ? item.image : item?.image?.publicURL || "",
       alt: item?.alt || "Partner logo",
       href: item?.href || "",
+      lighten: Boolean(item?.lighten),
     }))
     .filter(item => item.image)
 
@@ -26,7 +27,9 @@ const LogosSection = ({ section = {} }) => {
               <img
                 src={item.image}
                 alt={item.alt || "Partner logo"}
-                className="rec-logo-banner__image"
+                className={`rec-logo-banner__image${
+                  item.lighten ? " rec-logo-banner__image--lighten" : ""
+                }`}
                 loading="lazy"
               />
             )
