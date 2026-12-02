@@ -15,12 +15,15 @@ sections:
       Mastering • Sound Production
     title: Recipe Musikproduktion  *studio* & music Collective
     type: hero
-    image: /img/mikrofon.jpg
-    description: |
+    image: /img/binson-echorec-2.jpeg
+    description: |+
       Recipe is a production studio by Nytorget in Stockholm.
       We create music and sound that is clear, bold, and emotionally precise.
       *Musicproduction and recording.
       *Mixing and mastering music or podcasts.
+      *Vocals and Voice Over recording.
+
+
     secondaryHref: /work
   - type: logos
     label: Industry partners
