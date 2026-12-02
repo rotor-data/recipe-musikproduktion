@@ -18,8 +18,8 @@ cta:
 galleryImages:
   - title: Owe Thörnqvist
     subtitle: ""
-    alt: Owe Thörnqvist
-    src: /img/IMG_E0679.jpg
+    alt: Owe Thörnquist
+    src: /img/IMG_E0680.jpg
     featured: true
   - featured: true
     title: Frida Öhrn
@@ -42,7 +42,7 @@ galleryImages:
     subtitle: ""
     alt: Daniel P & Amy D
     src: /img/IMG_0145-2.jpeg
-    featured: true
+    featured: false
   - title: Rennie Mirro
     subtitle: ""
     alt: Rennie Mirro
@@ -77,7 +77,7 @@ galleryImages:
     subtitle: ""
     alt: Gustaf Hielm
     src: /img/IMG_1694-2.jpeg
-  - featured: false
+  - featured: true
     title: Steffe Sundström
     subtitle: ""
     alt: Steffe Sundström
@@ -229,12 +229,6 @@ galleryImages:
     subtitle: ""
     alt: Marcus Högquist
     src: /img/IMG_0401.jpg
-  - featured: false
-    title: Alexis
-    subtitle: ""
-    alt: Alexis
-    src: /img/alexis.jpg
-    cropPosition: center
   - title: Nina och Erika
     subtitle: ""
     alt: Nina och Erika
@@ -243,10 +237,6 @@ galleryImages:
     subtitle: ""
     alt: Anders och Kim
     src: /img/IMG_7231.JPG
-  - title: Owe Thörnqvist
-    subtitle: ""
-    alt: Owe Thörnquist
-    src: /img/IMG_E0680.jpg
   - title: Owe Thörnqvist
     subtitle: ""
     alt: Owe Thörnqvist
@@ -260,6 +250,12 @@ galleryImages:
     subtitle: ""
     alt: Binson Echorec 2 T7E
     src: /img/binson-echorec-2.jpeg
+    cropPosition: center
+  - featured: false
+    title: Alexis
+    subtitle: ""
+    alt: Alexis
+    src: /img/alexis.jpg
     cropPosition: center
   - featured: false
     title: Yamaha Recording
