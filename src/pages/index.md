@@ -21,7 +21,9 @@ sections:
       We create music and sound that is clear, bold, and emotionally precise.
       *Musicproduction and recording.
       *Mixing and mastering music or podcasts.
-      *Vocals and Voice Over recording.
+      *Vocals and Voice-Over recording.
+      *Sounddesign for video.
+
 
 
     secondaryHref: /work
