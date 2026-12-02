@@ -36,7 +36,7 @@ export const IndexPageTemplate = ({ content, peopleTeasers = [] }) => {
   }, [])
 
   const workItems = useMemo(() => {
-    const picked = selectStartPageVideos(channelVideos, 5)
+    const picked = selectStartPageVideos(channelVideos)
 
     return picked.videos.map(video => ({
       id: video.id,

@@ -83,11 +83,14 @@ export const fetchYoutubeVideos = async () => {
 // Picking what the start page shows: the videos tagged "featured" on
 // YouTube, and only those. Tagging is the whole control — a video that is
 // not tagged must not creep onto the start page just because there is room
-// for it. With nothing tagged the page falls back to the first few, so it is
-// never empty. Curation happens where the videos live, so there is no second
-// list to keep in sync. Kept pure so it can be tested without a browser or
-// the API.
-export const selectStartPageVideos = (channel, limit = 5) => {
+// for it, and every video that is tagged is shown. A cap here would quietly
+// drop the sixth video the editor tagged and give no sign of why.
+//
+// The fallback is capped, because it is not a choice anyone made: with
+// nothing tagged the page would otherwise show the entire channel. Curation
+// happens where the videos live, so there is no second list to keep in sync.
+// Kept pure so it can be tested without a browser or the API.
+export const selectStartPageVideos = (channel, fallbackLimit = 5) => {
   const all = Array.isArray(channel) ? channel : []
   const isFeatured = video =>
     Boolean(
@@ -98,8 +101,7 @@ export const selectStartPageVideos = (channel, limit = 5) => {
 
   const featured = all.filter(isFeatured)
 
-  return {
-    source: featured.length ? "tagged" : "latest",
-    videos: (featured.length ? featured : all).slice(0, limit),
-  }
+  return featured.length
+    ? { source: "tagged", videos: featured }
+    : { source: "latest", videos: all.slice(0, fallbackLimit) }
 }

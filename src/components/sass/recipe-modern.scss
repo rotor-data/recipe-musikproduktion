@@ -497,9 +497,13 @@ body {
   font-family: "Space Grotesk", "stratos", sans-serif;
 }
 
+// Five across on a full-width desktop, and fewer as the window narrows,
+// without a breakpoint for each step: the editor decides how many videos to
+// tag and the row finds its own count. A fixed column count would strand a
+// sixth video on a line of its own at every width.
 .rec-work-preview-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 0.8rem;
 }
 
@@ -1509,7 +1513,6 @@ body {
     display: block;
   }
 
-  .rec-work-preview-grid,
   .rec-solutions-grid,
   .rec-work__videos,
   .rec-people__grid--featured,

@@ -33,6 +33,14 @@
   bygget fungerar, men en framtida uppgradering kan ta bort den under oss.
   En rad att lägga till när vi ändå rör beroendena.
 
+## Önskemål från Jocke 2026-11-15
+
+- **En logga som jpeg eller liknande till Gaffa-bladet.** Jockes ord. Inte
+  en sajtändring — en fil att skicka honom. Ska göras, bara inte nu.
+- **En projektruta under Contact: namn, projekt/önskemål, tidsperiod.**
+  Jockes skiss. Daniel vill lösa det på något annat sätt än ett formulär i
+  sajten, så vad det blir är inte avgjort. Fråga innan något byggs.
+
 ## Netlify-flytten
 
 - Domänen är tillbaka på Squarespace sedan rollbacken. Netlify-certet är giltigt
