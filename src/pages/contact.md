@@ -14,8 +14,8 @@ contact:
   operatorLabel: Operator Main
   mapEmbedUrl: https://maps.google.com/maps?q=Nytorget%204%20116%2040%20Stockholm%20Sweden&z=16&output=embed
   panelTag: ""
-  addressBody: |
-    4 Nytorget
+  addressBody: |-
+    Nytorget 4
 
     116 40, Stockholm, Sweden
   emailLabel: Frequency link
