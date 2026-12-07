@@ -43,19 +43,8 @@
 
 ## Netlify-flytten
 
-- Domänen är tillbaka på Squarespace sedan rollbacken. Netlify-certet gäller
-  till 2026-12-08 15:11 UTC och täcker både apex och www.
-- **DNS ligger hos Loopia** (`ns1/ns2.loopiagroup.com`) och ska stanna där.
-  Netlify har en egen DNS-zon för domänen (`dns1–4.p03.nsone.net`) men den
-  får inte användas: domänen bär Jockes mail — MX till `mail`/`mail2`, SPF,
-  `autoconfig`, `autodiscover`, `webmail`, `_dmarc`, allt mot Loopias IP:n.
-  Flyttas namnservrarna till Netlify slutar info@recipemusikproduktion.se
-  fungera. Byt bara webbposterna.
-- **De två poster som ska ändras hos Loopia**, TTL 300:
-  - `recipemusikproduktion.se` A: `198.185.159.144` → `75.2.60.5`
-  - `www` CNAME: `ext-cust.squarespace.com` → `recipe-music.netlify.app`
-  Rör inte MX, TXT/SPF eller mail-värdnamnen. (Anteckningen sa tidigare tre
-  poster; uppslagning 2026-12-02 visar två webbposter.)
-- **`www` saknas som domain alias på Netlify-projektet.** Måste läggas till,
-  annars svarar inte www även när CNAME:t pekar rätt.
+- **Kvar att göra: byt de två webbposterna hos Loopia.** Värdena och vad som
+  inte får röras står i [dns.md](dns.md). Certet hos Netlify gäller till
+  2026-12-08 15:11 UTC.
+- `www` är tillagd som domain alias på Netlify-projektet (2026-12-07).
 - Squarespace-abonnemanget är inte uppsagt.
