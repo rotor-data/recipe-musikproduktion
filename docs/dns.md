@@ -1,12 +1,13 @@
 # DNS för recipemusikproduktion.se
 
 Gäller var domänen pekar och vad som inte får röras. Läs den innan du ändrar
-något i Loopias panel eller i Netlifys domäninställningar.
+något i Websupports panel eller i Netlifys domäninställningar.
 
 ## Det viktigaste först: flytta inte namnservrarna
 
-DNS ligger hos **Loopia** (`ns1.loopiagroup.com`, `ns2.loopiagroup.com`) och
-ska stanna där.
+Kontot ligger hos **Websupport** (admin.websupport.se), namnservrarna heter
+`ns1.loopiagroup.com` och `ns2.loopiagroup.com` — samma koncern. DNS ska
+stanna där.
 
 Netlify har en egen DNS-zon för domänen, med namnservrarna
 `dns1–4.p03.nsone.net`. Den ser ut som den enkla vägen och är en fälla.
@@ -33,9 +34,35 @@ Två poster styr var sajten ligger. TTL 300 vid byte, så ett misstag går att
 | `www` | CNAME | `ext-cust.squarespace.com` | `recipe-music.netlify.app` |
 
 `75.2.60.5` är Netlifys lastbalanserare (`apex-loadbalancer.netlify.com`).
-Loopia stöder inte ALIAS på apex, så det blir en A-post.
+Websupport stöder inte ALIAS på apex, så det blir en A-post.
 
 Rör inte MX, TXT/SPF eller mail-värdnamnen.
+
+**Ändra apex först, www sedan.** Tar man www först pekar www på Netlify
+medan apex fortfarande ligger på Squarespace: Squarespace skickar apex till
+www, Netlify skickar www till apex, och besökaren fastnar i en loop.
+
+Det finns en tredje post från Squarespace:
+
+| Namn | Typ | Värde |
+|---|---|---|
+| `hcnzd3zrb6dxhna3f7c6` | CNAME | `verify.squarespace.com` |
+
+Den är Squarespaces domänverifiering och påverkar inte Netlify. Den får ligga
+kvar så länge abonnemanget där inte är uppsagt — den behövs för att kunna gå
+tillbaka. Den syns inte med `dig`, eftersom namnet inte går att gissa.
+
+## Så gjordes det
+
+Bytet 2026-12-07 gjordes i Websupports panel, en post i taget via
+**DNS → Översikt → Uppdatera**. Zonen publicerades till namnservrarna inom
+30 sekunder.
+
+Samma byte gjordes 2026-09-09 och rullades tillbaka 2026-09-18. Värdena ovan
+är verifierade mot **DNS → Ändringshistorik**, som sparar varje ändring med
+både den nya posten och hela zonen som den såg ut innan. Den loggen är facit
+om något är oklart — den går också att återställa från, men gör det bara om
+du vet exakt vilken tidpunkt du vill tillbaka till.
 
 ## På Netlify-sidan
 

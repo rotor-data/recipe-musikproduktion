@@ -43,8 +43,8 @@
 
 ## Netlify-flytten
 
-- **Kvar att göra: byt de två webbposterna hos Loopia.** Värdena och vad som
-  inte får röras står i [dns.md](dns.md). Certet hos Netlify gäller till
-  2026-12-08 15:11 UTC.
-- `www` är tillagd som domain alias på Netlify-projektet (2026-12-07).
-- Squarespace-abonnemanget är inte uppsagt.
+- **Domänen pekar på Netlify sedan 2026-12-07.** Apex och www verifierade,
+  mailen orörd. Hur det gjordes står i [dns.md](dns.md).
+- **Squarespace-abonnemanget är inte uppsagt.** Sajten ligger kvar där och
+  kostar pengar. Verifieringsposten `hcnzd3zrb6dxhna3f7c6` ligger också kvar
+  så länge, så att en återgång är möjlig. Säg upp när ni är nöjda.
