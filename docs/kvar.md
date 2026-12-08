@@ -45,6 +45,10 @@
 
 - **Domänen pekar på Netlify sedan 2026-12-07.** Apex och www verifierade,
   mailen orörd. Hur det gjordes står i [dns.md](dns.md).
+- **Kontrollera certet i början av februari 2027.** Det förnyades 2026-12-08
+  och går ut 2027-03-08; Netlify ska förnya automatiskt runt 6 februari. Den
+  automatiken har fallit en gång och försökte inte igen, så den är värd en
+  kontroll, inte ett förtroende. Kommandot står i [dns.md](dns.md).
 - **Squarespace-abonnemanget är inte uppsagt.** Sajten ligger kvar där och
   kostar pengar. Verifieringsposten `hcnzd3zrb6dxhna3f7c6` ligger också kvar
   så länge, så att en återgång är möjlig. Säg upp när ni är nöjda.

@@ -70,8 +70,28 @@ du vet exakt vilken tidpunkt du vill tillbaka till.
 - Primär domän är apex, och `www` ska ligga som **domain alias** — annars
   svarar inte www även när CNAME:t pekar rätt. Rollbacken 2026 tömde
   `domain_aliases`; den lades tillbaka 2026-12-07.
-- `force_ssl` är på. Certet utfärdas av Netlify och täcker både apex och www.
-  Det förnyas automatiskt när domänen pekar hit.
+- `force_ssl` är på. Certet utfärdas av Netlify (Let's Encrypt) och täcker både
+  apex och www.
+
+**Tvinga en förnyelse efter varje DNS-byte.** Netlify förnyar automatiskt cirka
+30 dagar före utgång, men bara om valideringen lyckas — och ett misslyckat
+försök blir liggande utan att något försöker igen. Pekade domänen någon
+annanstans när förnyelsen kördes står felet kvar i `renewal_error_message`
+tills någon rör det, och certet löper ut.
+
+Det hände 2026-12-08: försöket 2026-11-09 föll med *"doesn't appear to be
+served by Netlify"* medan domänen låg kvar på Squarespace, certet gick ut
+15:11 UTC, och sajten föll tillbaka på Netlifys `*.netlify.app`-cert — som
+inte matchar domännamnet, så webbläsare varnade för att sajten var falsk.
+
+```sh
+curl -X POST -H "Authorization: Bearer $TOKEN" \
+  https://api.netlify.com/api/v1/sites/$SITE_ID/ssl/renew
+```
+
+`POST /ssl` är något annat — det är för egna cert och svarar 422. Kontrollera
+efteråt att `renewal_error_message` är `null` och att `expires_at` flyttats
+fram; det tar under en minut.
 
 Observera att riktningen är omvänd mot Squarespace: där gick apex till www,
 här går www till apex.
