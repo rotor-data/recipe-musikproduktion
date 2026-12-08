@@ -619,10 +619,13 @@ body {
   justify-content: flex-end;
 }
 
+// Five across, because five is the ceiling everywhere else: the CMS allows at
+// most five Featured images and the template slices to five. A sixth column
+// could never fill, and left the strip ending one cell short of its own edge.
 .rec-people-strip {
   margin-top: 1.3rem;
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.5rem;
 }
 
