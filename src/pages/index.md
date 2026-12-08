@@ -67,6 +67,16 @@ sections:
     highlightPosition: left
     ctaText: Open work
     ctaLink: /work
+  - type: people
+    pretitle: People
+    title: The studio
+    body: |
+      Efficient sessions, clear communication, and consistent delivery.
+    highlightPosition: right
+    ctaText: View gallery
+    ctaLink: /people
+    secondaryCtaText: Start a project
+    secondaryCtaLink: /contact
   - type: cta
     title: for more info, please contact us!
     buttonText: Contact us
