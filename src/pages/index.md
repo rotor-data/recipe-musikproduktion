@@ -65,9 +65,9 @@ sections:
       Efficient sessions, clear communication, and consistent delivery.
     secondaryCtaText: Start a project
     ctaLink: /people
-    pretitle: People
+    pretitle: Guests
     secondaryCtaLink: /contact
-    title: The studio
+    title: Check out gallery
     type: people
     highlightPosition: right
     ctaText: View gallery
