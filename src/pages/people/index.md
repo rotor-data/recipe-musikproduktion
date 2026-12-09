@@ -31,7 +31,7 @@ galleryImages:
     subtitle: ""
     alt: Bengan Jansson
     src: /img/IMG_E0932.jpg
-    featured: true
+    featured: false
   - featured: true
     title: Rickard Linda och Jany
     subtitle: ""
@@ -77,6 +77,7 @@ galleryImages:
     subtitle: ""
     alt: Gustaf Hielm
     src: /img/IMG_1694-2.jpeg
+    featured: true
   - featured: true
     title: Steffe Sundström
     subtitle: ""
