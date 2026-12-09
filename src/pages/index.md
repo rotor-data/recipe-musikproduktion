@@ -61,22 +61,22 @@ sections:
         href: ""
       - image: /img/logo-gallery/kvartal-logga.png
         alt: Kvartal
+  - body: |
+      Efficient sessions, clear communication, and consistent delivery.
+    secondaryCtaText: Start a project
+    ctaLink: /people
+    pretitle: People
+    secondaryCtaLink: /contact
+    title: The studio
+    type: people
+    highlightPosition: right
+    ctaText: View gallery
   - type: work
     pretitle: Work
     title: Selected projects
     highlightPosition: left
     ctaText: Open work
     ctaLink: /work
-  - type: people
-    pretitle: People
-    title: The studio
-    body: |
-      Efficient sessions, clear communication, and consistent delivery.
-    highlightPosition: right
-    ctaText: View gallery
-    ctaLink: /people
-    secondaryCtaText: Start a project
-    secondaryCtaLink: /contact
   - type: cta
     title: for more info, please contact us!
     buttonText: Contact us
