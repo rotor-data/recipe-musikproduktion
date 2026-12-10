@@ -9,7 +9,7 @@ contact:
   locationTitle: Location
   operatorBody: |
     Joakim Lundgren
-  pageTitle: Contact
+  pageTitle: CONTACT
   locationBadge: "Target: Recipe HQ"
   operatorLabel: Operator Main
   mapEmbedUrl: https://maps.google.com/maps?q=Nytorget%204%20116%2040%20Stockholm%20Sweden&z=16&output=embed
