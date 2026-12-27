@@ -45,7 +45,7 @@ sections:
       - image: /img/logo-gallery/SVT_Logotyp_RGB_neg.png
         alt: SVT
         href: ""
-      - image: /img/pngfind.com-meijiao-png-3331548.png
+      - image: /img/universal-5.png
         alt: Universal
       - image: /img/logo-gallery/TLC_Logo.svg.png
         alt: TLC
@@ -53,6 +53,9 @@ sections:
       - image: /img/logo-gallery/TV4sweden_logo.svg.png
         alt: TV4
         href: ""
+      - lightenMode: auto
+        image: /img/warner_music_sweden_white.png
+        alt: Warner Music
       - image: /img/logo-gallery/VPLAY-B.ST.png
         alt: Viaplay
         href: ""
