@@ -45,7 +45,7 @@ sections:
       - image: /img/logo-gallery/SVT_Logotyp_RGB_neg.png
         alt: SVT
         href: ""
-      - image: /img/universal-5.png
+      - image: /img/universal6.png
         alt: Universal
       - image: /img/logo-gallery/TLC_Logo.svg.png
         alt: TLC
